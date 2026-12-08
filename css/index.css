@@ -9,12 +9,14 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    background-image: url(/images/pexels-shota-legashvili-770137358-18833053.jpg);
+    background-size: cover;
 }
 
 .content{
     height: 70%;
     width: 30%;
-    border: 1px solid green;
+    border: 1px solid gray ;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -27,6 +29,8 @@ body{
 }
 .content h1{
     margin-top: -5px;
+    color: orange;
+    font-weight: bold;
 }
 .content button{
     height: 10%;
@@ -39,4 +43,5 @@ body{
 .content h2{
     font-weight: 100;
     font-size: 15px;
+    color: peru;
 }
